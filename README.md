@@ -1,27 +1,97 @@
-# MyPortfolio
+# 🌐 Angular Portfolio
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.2.11.
+This project is a personal portfolio built with Angular.  
+It showcases my projects, skills, and contact information.
 
-## Development server
+## 🚀 Technologies Used
+- Angular
+- TypeScript
+- HTML / CSS
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## 📌 Features
+- Personal introduction
+- Projects showcase
+- Angular routing navigation
+- Responsive design
 
-## Code scaffolding
+## ⚙️ Installation
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Clone the repository:
+```bash
+git clone https://github.com/your-username/portfolio-angular.git
 
-## Build
+Install dependencies:
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+npm install
 
-## Running unit tests
+Run the development server:
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+ng serve
 
-## Running end-to-end tests
+Open your browser at:
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+http://localhost:4200/
+📫 Contact
+GitHub: https://github.com/your-username
+🚧 Status
 
-## Further help
+This project is currently under development.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+
+---
+
+## 🔥 Petite amélioration (optionnelle)
+Tu peux ajouter en haut :
+
+```md
+🚧 Work in progress
+
+Si tu veux, je peux te faire une version plus stylée (avec badges, animations, icônes GitHub) pour vraiment te démarquer 😎
+
+ok
+
+Parfait 😎 je te fais une version stylée + pro de ton README pour GitHub — tu peux copier-coller direct 👇
+
+🚀 README stylé
+# 🌐 Angular Portfolio
+
+🚧 Work in Progress
+
+A modern personal portfolio built with Angular to showcase my projects, skills, and experience in web development.
+
+---
+
+## 🛠️ Tech Stack
+
+- Angular
+- TypeScript
+- HTML
+- CSS
+
+---
+
+## ✨ Features
+
+- 👤 Personal introduction
+- 💼 Projects showcase
+- 🔄 Angular routing
+- 📱 Fully responsive design
+
+---
+
+## ⚙️ Installation
+
+```bash
+git clone https://github.com/your-username/portfolio-angular.git
+cd portfolio-angular
+npm install
+ng serve
+🌍 Live Demo
+
+Coming soon...
+
+📫 Contact
+GitHub: https://github.com/chelbihayfa89
+📌 Status
+
+🚧 This project is currently under development and will be updated regularly.
